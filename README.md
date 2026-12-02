@@ -3,8 +3,8 @@
 Words and Numbers
 
 - Managing Director, [Words & Numbers, LLC](https://wordsnumbers.ai)
-- Adjunct Professor, Computer Science, Western Michigan University.
-- Advisor at Large, [Wordnik Society](https://wordnik.com).
+- Adjunct Professor, Computer Science, Western Michigan University
+- Advisor at Large, [Wordnik Society](https://wordnik.com)
 
 
 
